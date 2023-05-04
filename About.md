@@ -1,5 +1,3 @@
-# About
-
 ## Why use ember-lifeline
 
 Ember applications have long life-cycles. A user may navigate to several pages

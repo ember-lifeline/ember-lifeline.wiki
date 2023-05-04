@@ -1,5 +1,3 @@
-# API
-
 ## `runTask`
 
 **TL;DR - Call `runTask(obj, fn, timeout)` on any object to schedule work.**

@@ -1,4 +1,6 @@
-# Why use ember-lifeline
+# About
+
+## Why use ember-lifeline
 
 Ember applications have long life-cycles. A user may navigate to several pages
 and use many different features before they leave the application. This
@@ -22,3 +24,10 @@ This addon introduces several functional utility methods to help manage async, o
 lifecycles, and the Ember runloop. These tools should provide a simple developer
 experience that allows engineers to focus on the business domain, and think less
 about the weird parts of working in a long-lived app.
+
+## How it works
+
+Ember Lifeline supports a functional API that enables entanglement - _the association of async behavior to object instances_. This allows you to write async code in your classes that can be automatically cleaned up for you when the object is destroyed.
+
+The API supports `run loop entanglement`, which ensures that your async code is cleaned up automatically.
+
